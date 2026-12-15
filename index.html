@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Integritetspolicy – Perrongen</title>
+  <title>Integritetspolicy för Perrongen</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -54,7 +54,7 @@
 
     .eyebrow {
       display: inline-block;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       font-weight: 700;
       letter-spacing: 0.03em;
       text-transform: uppercase;
@@ -67,13 +67,13 @@
 
     h1 {
       margin: 0 0 6px;
-      font-size: 2rem;
+      font-size: 1.9rem;
       line-height: 1.2;
       letter-spacing: -0.02em;
     }
 
     .updated {
-      margin: 0 0 28px;
+      margin: 0 0 22px;
       font-size: 0.92rem;
       color: var(--muted);
     }
@@ -83,6 +83,12 @@
       font-size: 1.2rem;
       color: var(--accent);
       letter-spacing: -0.01em;
+    }
+
+    h3 {
+      margin: 20px 0 6px;
+      font-size: 1.02rem;
+      color: var(--text);
     }
 
     p {
@@ -95,7 +101,7 @@
     }
 
     li {
-      margin-bottom: 8px;
+      margin-bottom: 6px;
     }
 
     a {
@@ -111,7 +117,7 @@
     hr {
       border: 0;
       border-top: 1px solid var(--border);
-      margin: 34px 0;
+      margin: 36px 0;
     }
 
     footer {
@@ -130,125 +136,141 @@
       }
 
       h1 {
-        font-size: 1.65rem;
+        font-size: 1.6rem;
       }
     }
   </style>
 </head>
 <body>
   <main>
-    <div class="eyebrow">Perrongen för iOS & iPadOS</div>
-    <h1>Integritetspolicy</h1>
-    <p class="updated">Senast uppdaterad: 15 december 2026</p>
-
-    <h2>1. Översikt</h2>
+    <div class="eyebrow">Svenska</div>
+    <h1>Integritetspolicy för Perrongen</h1>
+    <p class="updated"><strong>Senast uppdaterad:</strong> 15 december 2026</p>
     <p>
-      Perrongen är utformad för att visa avgående och ankommande tåg, spårinformation, tågvägar och
-      tågpositioner i realtid. Appen kräver inget användarkonto och lagrar inga personuppgifter på
-      utvecklarens servrar.
-    </p>
-    <p>
-      Gratisläget i Perrongen finansieras med en diskret bannerannons. Genom engångsköpet
-      <strong>Perrongen Pro</strong> tas all reklam bort och funktioner som Tågläge och fullständig
-      tågdata låses upp.
+      Denna integritetspolicy beskriver hur appen <strong>Perrongen</strong> hanterar uppgifter när du använder tjänsten på iPhone eller iPad.
     </p>
 
-    <h2>2. Platsinformation (GPS)</h2>
-    <p>
-      Om du väljer att ge appen tillgång till din plats medan appen används (<em>When In Use</em>)
-      används din GPS-position enbart lokalt på din enhet för att beräkna avstånd och visa de närmaste
-      tågstationerna.
-    </p>
+    <h2>1. Personuppgiftsansvarig</h2>
+    <p>Ansvarig för behandlingen av uppgifter i appen är:</p>
     <ul>
-      <li>Din exakta GPS-position skickas aldrig till utvecklaren, Trafikverket eller någon annan extern server.</li>
-      <li>Platsdata lagras inte i någon databas och loggas inte över tid.</li>
-      <li>Du kan när som helst återkalla eller ändra platsbehörigheten under <strong>Inställningar → Integritet och säkerhet → Platstjänster → Perrongen</strong> på din enhet.</li>
+      <li><strong>Utvecklare:</strong> Conny Ahlgren</li>
+      <li><strong>E-post:</strong> <a href="mailto:conny@ahlgren.me">conny@ahlgren.me</a></li>
     </ul>
 
-    <h2>3. Trafikinformation och karttjänster</h2>
+    <h2>2. Vilka uppgifter som behandlas och varför</h2>
+
+    <h3>Platsdata (GPS)</h3>
     <p>
-      För att visa aktuella tågtider, tågvägar och GPS-positioner för tåg hämtar appen öppen trafikdata
-      direkt från Trafikverkets API över krypterad anslutning (HTTPS). När du öppnar detaljvyn för ett tåg
-      används även Apple MapKit för att visa karta och hållplatser.
-    </p>
-    <p>
-      Vid dessa anrop behandlas endast nödvändig teknisk anslutningsinformation (såsom enhetens IP-adress)
-      av respektive tjänsteleverantör för att kunna leverera svaret till din enhet.
+      Om du ger appen tillåtelse till platsåtkomst används din ungefärliga eller exakta position lokalt på enheten för att automatiskt hitta och visa närmaste tågstation. Din GPS-position lagras inte på någon extern server och delas inte vidare av utvecklaren. Du kan när som helst stänga av platsåtkomst i iOS Inställningar.
     </p>
 
-    <h2>4. Lokal lagring på enheten</h2>
+    <h3>Trafikinformation från Trafikverket</h3>
     <p>
-      Appen sparar dina egna inställningar lokalt på din enhet (via iOS lokala lagring och App Group)
-      för att ge en snabbare upplevelse och synkronisera innehåll mellan huvudappen, hemskärmswidgetar
-      och Live Activities på låsskärmen:
+      Perrongen hämtar tidtabeller, trafikmeddelanden och tågpositioner direkt från Trafikverkets öppna API. Appen kräver inget användarkonto och skickar inga personuppgifter (såsom namn, e-postadress eller GPS-koordinater) till Trafikverket.
+    </p>
+
+    <h3>Annonsering (Google AdMob) och GDPR-samtycke</h3>
+    <p>
+      Gratisläget i Perrongen finansieras med en bannerannons som levereras av <strong>Google AdMob</strong> (Google Ireland Limited). För att visa och begränsa frekvensen av annonser samt mäta annonsvisning kan Google Mobile Ads SDK behandla:
     </p>
     <ul>
-      <li>Senast valda stationer och visningsriktning (avgående eller ankommande).</li>
-      <li>Dina stjärnmarkerade favoritstationer samt val av utseende.</li>
-      <li>Cachelagrad lista över svenska tågstationer och deras koordinater.</li>
-      <li>Upplåsningsstatus för <strong>Perrongen Pro</strong>.</li>
+      <li>Enhetsidentifierare (Device ID)</li>
+      <li>Ungefärlig plats baserad på IP-adress</li>
+      <li>Teknisk enhets- och kraschdiagnostik samt interaktion med annonser</li>
     </ul>
     <p>
-      Denna information lämnar aldrig din enhet och raderas automatiskt om du avinstallerar appen.
+      Innan annonser laddas inom EU/EES inhämtas ditt samtycke via Googles samtyckesverktyg (<strong>User Messaging Platform / UMP</strong>). Du kan när som helst ändra eller återkalla ditt samtycke under <strong>Inställningar → Annons- & integritetsinställningar (GDPR)</strong> inne i appen.
+    </p>
+    <p>
+      Om du låser upp <strong>Perrongen Pro</strong> tas all reklam bort och inga annonsanrop görs längre från appen.
     </p>
 
-    <h2>5. Annonsering (Google AdMob), GDPR och köp i appen</h2>
+    <h3>Köp i appen (Apple StoreKit)</h3>
     <p>
-      I gratisläget visas en bannerannons som levereras av <strong>Google AdMob</strong> (Google Ireland Limited).
-      För att kunna visa annonser, begränsa hur ofta samma annons visas samt mäta annonsleverans kan
-      Google Mobile Ads SDK behandla:
-    </p>
-    <ul>
-      <li>Enhetsidentifierare (Device ID).</li>
-      <li>Ungefärlig plats baserad på enhetens IP-adress.</li>
-      <li>Teknisk enhets-, prestanda- och kraschdiagnostik samt interaktion med annonser.</li>
-    </ul>
-    <p>
-      Innan annonser laddas inom EU/EES, Storbritannien och Schweiz inhämtas ditt samtycke via Googles
-      samtyckesverktyg (<strong>User Messaging Platform / UMP</strong>). Du kan när som helst granska,
-      ändra eller återkalla ditt samtycke inne i appen under
-      <strong>Inställningar → Annons- & integritetsinställningar (GDPR)</strong>.
-    </p>
-    <p>
-      Om du köper <strong>Perrongen Pro</strong> inaktiveras alla annonsanrop permanent i appen.
-      Engångsköpet hanteras helt av Apple via App Store (StoreKit) och utvecklaren får aldrig tillgång
-      till dina betalnings- eller kortuppgifter.
+      Engångsköpet <em>Perrongen Pro</em> hanteras helt av Apple via App Store. Utvecklaren får aldrig tillgång till dina betalnings- eller kortuppgifter.
     </p>
 
-    <h2>6. Ändringar i policyn</h2>
+    <h3>Lokal lagring på enheten</h3>
     <p>
-      Om appens funktioner förändras på ett sätt som påverkar hur information behandlas uppdateras denna
-      integritetspolicy och datumet högst upp på sidan.
+      Dina valda favoritstationer, visningsinställningar och köpstatus sparas lokalt på din enhet (samt i appens delade behållare för hemskärmswidgetar).
     </p>
 
-    <h2>7. Kontakt</h2>
+    <h2>3. Dina rättigheter enligt GDPR</h2>
     <p>
-      Har du frågor om denna integritetspolicy, dina rättigheter enligt GDPR eller hur Perrongen fungerar
-      är du välkommen att kontakta utvecklaren:
+      Enligt dataskyddsförordningen (GDPR) har du rätt att begära information om, rättelse av eller radering av personuppgifter som behandlas, samt rätt att invända mot eller begränsa behandling. Eftersom Perrongen inte lagrar några personuppgifter på egna servrar kan du när som helst radera all lokalt lagrad appdata genom att avinstallera appen, och hantera annonsdata via samtyckesinställningarna i appen eller i iOS Inställningar.
     </p>
+
+    <h2>4. Kontakt</h2>
     <p>
-      <strong>Conny Ahlgren</strong><br />
-      E-post: <a href="mailto:conny@ahlgren.me">conny@ahlgren.me</a>
+      Har du frågor om integritetspolicyn eller hur Perrongen hanterar data är du välkommen att kontakta <a href="mailto:conny@ahlgren.me">conny@ahlgren.me</a>.
     </p>
 
     <hr />
 
-    <div class="eyebrow">English Summary</div>
-    <h2>Privacy Policy – Perrongen</h2>
-    <p>
-      <strong>Perrongen</strong> provides real-time Swedish railway departure and arrival boards, route stops,
-      and live train positions using open data from Trafikverket and Apple MapKit. No user account is required,
-      and no personal data is stored on developer servers.
+    <div class="eyebrow">English</div>
+    <h1 lang="en">Privacy Policy for Perrongen</h1>
+    <p class="updated" lang="en"><strong>Last updated:</strong> December 15, 2026</p>
+    <p lang="en">
+      This Privacy Policy explains how the <strong>Perrongen</strong> mobile application handles information when you use the app on iPhone or iPad.
     </p>
-    <ul>
-      <li><strong>Location (GPS):</strong> Used strictly on-device while the app is in use to find nearby stations. Exact GPS coordinates are never transmitted or stored externally.</li>
-      <li><strong>Advertising & GDPR Consent:</strong> The free version displays a banner ad via Google AdMob (Google Ireland Limited), which may process Device ID, IP-based coarse location, ad interactions, and diagnostics. In the EEA/UK/Switzerland, consent is requested via Google's User Messaging Platform (UMP) prior to loading ads and can be updated anytime under <em>Settings → Annons- & integritetsinställningar (GDPR)</em>.</li>
-      <li><strong>In-App Purchase (Perrongen Pro):</strong> Processed entirely by Apple via StoreKit. Unlocking Pro permanently removes all ads and disables ad requests.</li>
-      <li><strong>Contact:</strong> Conny Ahlgren – <a href="mailto:conny@ahlgren.me">conny@ahlgren.me</a></li>
+
+    <h2 lang="en">1. Data Controller</h2>
+    <p lang="en">The developer responsible for data processing in the app is:</p>
+    <ul lang="en">
+      <li><strong>Developer:</strong> Conny Ahlgren</li>
+      <li><strong>Email:</strong> <a href="mailto:conny@ahlgren.me">conny@ahlgren.me</a></li>
     </ul>
 
+    <h2 lang="en">2. Information We Process and Why</h2>
+
+    <h3 lang="en">Location Data (GPS)</h3>
+    <p lang="en">
+      If you grant location permission, your device's location is used locally on your device to automatically locate and display the nearest railway station. Your GPS coordinates are never stored on any developer server or shared with third parties. You can revoke location access at any time in iOS Settings.
+    </p>
+
+    <h3 lang="en">Railway Timetable Data (Trafikverket)</h3>
+    <p lang="en">
+      Perrongen fetches departure boards, arrival boards, service alerts, and live train positions directly from the Swedish Transport Administration's (Trafikverket) open API. The app does not require a user account and does not transmit personal data or GPS coordinates to Trafikverket.
+    </p>
+
+    <h3 lang="en">Advertising (Google AdMob) and GDPR Consent</h3>
+    <p lang="en">
+      The free tier of Perrongen displays a banner ad provided by <strong>Google AdMob</strong> (Google Ireland Limited). To serve ads, enforce frequency caps, and measure ad performance, the Google Mobile Ads SDK may collect and process:
+    </p>
+    <ul lang="en">
+      <li>Device identifiers (Device ID)</li>
+      <li>Coarse location inferred from your IP address</li>
+      <li>Ad interaction data and technical crash/performance diagnostics</li>
+    </ul>
+    <p lang="en">
+      For users in the European Economic Area (EEA), the UK, and Switzerland, consent is requested via Google's <strong>User Messaging Platform (UMP)</strong> before ads are loaded. You can review or withdraw your consent at any time inside the app under <strong>Settings → Annons- & integritetsinställningar (GDPR)</strong>.
+    </p>
+    <p lang="en">
+      Upgrading to <strong>Perrongen Pro</strong> permanently removes all advertisements and disables ad requests.
+    </p>
+
+    <h3 lang="en">In-App Purchases (Apple StoreKit)</h3>
+    <p lang="en">
+      The one-time <em>Perrongen Pro</em> purchase is processed entirely by Apple through the App Store. The developer never receives or stores your payment card details.
+    </p>
+
+    <h3 lang="en">Local On-Device Storage</h3>
+    <p lang="en">
+      Your favorite stations, appearance preferences, and Pro unlock status are stored locally on your device (including the shared App Group container used by Perrongen's home screen widgets).
+    </p>
+
+    <h2 lang="en">3. Your Rights Under GDPR</h2>
+    <p lang="en">
+      Under the General Data Protection Regulation (GDPR), you have the right to access, rectify, erase, or restrict the processing of your personal data. Because Perrongen does not store personal data on external developer servers, you can clear all local app data at any time by uninstalling the app, and manage advertising consent via the privacy settings inside the app or in iOS Settings.
+    </p>
+
+    <h2 lang="en">4. Contact</h2>
+    <p lang="en">
+      If you have any questions regarding this Privacy Policy, please contact <a href="mailto:conny@ahlgren.me">conny@ahlgren.me</a>.
+    </p>
+
     <footer>
-      Perrongen – Nästa tåg & spår i realtid.
+      Perrongen – Conny Ahlgren
     </footer>
   </main>
 </body>
