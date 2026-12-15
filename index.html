@@ -6,22 +6,25 @@
   <title>Integritetspolicy – Perrongen</title>
   <style>
     :root {
-      --bg: #f5f7fb;
+      color-scheme: light dark;
+      --bg: #eef2f8;
       --card: #ffffff;
-      --text: #141824;
-      --muted: #525d73;
-      --accent: #1d6ce0;
-      --border: rgba(20, 24, 36, 0.09);
+      --text: #111827;
+      --muted: #4b5563;
+      --accent: #0d4299;
+      --border: rgba(0, 0, 0, 0.09);
+      --badge-bg: rgba(13, 66, 153, 0.10);
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #0c101b;
-        --card: #151b2b;
-        --text: #eef2fa;
-        --muted: #9aa6bf;
-        --accent: #5ca2ff;
-        --border: rgba(238, 242, 250, 0.10);
+        --bg: #0b0f17;
+        --card: #161b26;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #ffd940;
+        --border: rgba(255, 255, 255, 0.10);
+        --badge-bg: rgba(255, 217, 64, 0.14);
       }
     }
 
@@ -31,192 +34,221 @@
 
     body {
       margin: 0;
-      padding: 2rem 1rem 4rem;
+      padding: 24px 16px 48px;
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg);
+      background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
     main {
-      max-width: 720px;
+      max-width: 740px;
       margin: 0 auto;
-      background-color: var(--card);
+      background: var(--card);
       border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 2.25rem 2rem;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+      border-radius: 22px;
+      padding: 32px 28px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
     }
 
-    header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 1.25rem;
-      margin-bottom: 1.75rem;
-    }
-
-    .badge {
+    .eyebrow {
       display: inline-block;
       font-size: 0.8rem;
-      font-weight: 600;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
       color: var(--accent);
-      background-color: rgba(29, 108, 224, 0.12);
-      padding: 0.25rem 0.7rem;
+      background: var(--badge-bg);
+      padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 0.6rem;
+      margin-bottom: 10px;
     }
 
     h1 {
-      margin: 0 0 0.35rem;
-      font-size: 1.85rem;
+      margin: 0 0 6px;
+      font-size: 2rem;
+      line-height: 1.2;
       letter-spacing: -0.02em;
     }
 
     .updated {
-      margin: 0;
-      font-size: 0.9rem;
+      margin: 0 0 28px;
+      font-size: 0.92rem;
       color: var(--muted);
     }
 
     h2 {
-      margin-top: 1.75rem;
-      margin-bottom: 0.5rem;
-      font-size: 1.15rem;
+      margin: 28px 0 10px;
+      font-size: 1.2rem;
+      color: var(--accent);
       letter-spacing: -0.01em;
     }
 
     p {
-      margin: 0 0 0.9rem;
+      margin: 0 0 14px;
     }
 
     ul {
-      margin: 0 0 1rem;
-      padding-left: 1.25rem;
+      margin: 0 0 16px;
+      padding-left: 20px;
     }
 
     li {
-      margin-bottom: 0.45rem;
+      margin-bottom: 8px;
     }
 
     a {
       color: var(--accent);
       text-decoration: none;
+      font-weight: 600;
     }
 
     a:hover {
       text-decoration: underline;
     }
 
-    footer {
-      margin-top: 2.25rem;
-      padding-top: 1.25rem;
+    hr {
+      border: 0;
       border-top: 1px solid var(--border);
-      font-size: 0.88rem;
-      color: var(--muted);
+      margin: 34px 0;
     }
 
-    @media (max-width: 540px) {
+    footer {
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
       main {
-        padding: 1.5rem 1.25rem;
+        padding: 24px 18px;
+        border-radius: 18px;
       }
 
       h1 {
-        font-size: 1.55rem;
+        font-size: 1.65rem;
       }
     }
   </style>
 </head>
 <body>
   <main>
-    <header>
-      <span class="badge">Perrongen för iOS</span>
-      <h1>Integritetspolicy</h1>
-      <p class="updated">Senast uppdaterad: 10 december 2026</p>
-    </header>
+    <div class="eyebrow">Perrongen för iOS & iPadOS</div>
+    <h1>Integritetspolicy</h1>
+    <p class="updated">Senast uppdaterad: 15 december 2026</p>
 
-    <section>
-      <h2>1. Översikt</h2>
-      <p>
-        Perrongen är utformad för att visa avgående och ankommande tåg, spårinformation, tågvägar och
-        tågpositioner i realtid utan att samla in personuppgifter om dig. Appen kräver inget användarkonto
-        och innehåller varken reklam eller spårningsverktyg.
-      </p>
-    </section>
+    <h2>1. Översikt</h2>
+    <p>
+      Perrongen är utformad för att visa avgående och ankommande tåg, spårinformation, tågvägar och
+      tågpositioner i realtid. Appen kräver inget användarkonto och lagrar inga personuppgifter på
+      utvecklarens servrar.
+    </p>
+    <p>
+      Gratisläget i Perrongen finansieras med en diskret bannerannons. Genom engångsköpet
+      <strong>Perrongen Pro</strong> tas all reklam bort och funktioner som Tågläge och fullständig
+      tågdata låses upp.
+    </p>
 
-    <section>
-      <h2>2. Platsinformation (GPS)</h2>
-      <p>
-        Om du väljer att ge appen tillgång till din plats medan appen används (<em>When In Use</em>)
-        används din GPS-position enbart lokalt på din enhet för att beräkna avstånd och visa de närmaste
-        tågstationerna.
-      </p>
-      <ul>
-        <li>Din exakta plats skickas aldrig till utvecklaren, Trafikverket eller någon annan extern server.</li>
-        <li>Platsdata lagras inte i någon databas och loggas inte över tid.</li>
-        <li>Du kan när som helst återkalla eller ändra platsbehörigheten under <strong>Inställningar &rarr; Integritet och säkerhet &rarr; Platstjänster &rarr; Perrongen</strong> på din iPhone.</li>
-      </ul>
-    </section>
+    <h2>2. Platsinformation (GPS)</h2>
+    <p>
+      Om du väljer att ge appen tillgång till din plats medan appen används (<em>When In Use</em>)
+      används din GPS-position enbart lokalt på din enhet för att beräkna avstånd och visa de närmaste
+      tågstationerna.
+    </p>
+    <ul>
+      <li>Din exakta GPS-position skickas aldrig till utvecklaren, Trafikverket eller någon annan extern server.</li>
+      <li>Platsdata lagras inte i någon databas och loggas inte över tid.</li>
+      <li>Du kan när som helst återkalla eller ändra platsbehörigheten under <strong>Inställningar → Integritet och säkerhet → Platstjänster → Perrongen</strong> på din enhet.</li>
+    </ul>
 
-    <section>
-      <h2>3. Trafikinformation och karttjänster</h2>
-      <p>
-        För att visa aktuella tågtider, tågvägar och GPS-positioner för tåg hämtar appen öppen trafikdata
-        direkt från Trafikverkets API över krypterad anslutning (HTTPS). När du öppnar detaljvyn för ett tåg
-        används även Apple MapKit för att visa karta och hållplatser.
-      </p>
-      <p>
-        Vid dessa anrop behandlas endast nödvändig teknisk anslutningsinformation (såsom enhetens IP-adress)
-        av respektive tjänsteleverantör för att kunna leverera svaret till din enhet.
-      </p>
-    </section>
+    <h2>3. Trafikinformation och karttjänster</h2>
+    <p>
+      För att visa aktuella tågtider, tågvägar och GPS-positioner för tåg hämtar appen öppen trafikdata
+      direkt från Trafikverkets API över krypterad anslutning (HTTPS). När du öppnar detaljvyn för ett tåg
+      används även Apple MapKit för att visa karta och hållplatser.
+    </p>
+    <p>
+      Vid dessa anrop behandlas endast nödvändig teknisk anslutningsinformation (såsom enhetens IP-adress)
+      av respektive tjänsteleverantör för att kunna leverera svaret till din enhet.
+    </p>
 
-    <section>
-      <h2>4. Lokal lagring på enheten</h2>
-      <p>
-        Appen sparar dina egna inställningar lokalt på din iPhone (via iOS lokala lagring och App Group)
-        för att ge en snabbare upplevelse och synkronisera innehåll mellan huvudappen, hemskärmswidgetar
-        och Live Activities på låsskärmen:
-      </p>
-      <ul>
-        <li>Senast valda stationer och visningsriktning (avgående eller ankommande).</li>
-        <li>Dina stjärnmarkerade favoritstationer.</li>
-        <li>Cachelagrad lista över svenska tågstationer och deras koordinater.</li>
-      </ul>
-      <p>
-        Denna information lämnar aldrig din enhet och raderas automatiskt om du avinstallerar appen.
-      </p>
-    </section>
+    <h2>4. Lokal lagring på enheten</h2>
+    <p>
+      Appen sparar dina egna inställningar lokalt på din enhet (via iOS lokala lagring och App Group)
+      för att ge en snabbare upplevelse och synkronisera innehåll mellan huvudappen, hemskärmswidgetar
+      och Live Activities på låsskärmen:
+    </p>
+    <ul>
+      <li>Senast valda stationer och visningsriktning (avgående eller ankommande).</li>
+      <li>Dina stjärnmarkerade favoritstationer samt val av utseende.</li>
+      <li>Cachelagrad lista över svenska tågstationer och deras koordinater.</li>
+      <li>Upplåsningsstatus för <strong>Perrongen Pro</strong>.</li>
+    </ul>
+    <p>
+      Denna information lämnar aldrig din enhet och raderas automatiskt om du avinstallerar appen.
+    </p>
 
-    <section>
-      <h2>5. Analys, spårning och reklam</h2>
-      <p>
-        Perrongen använder inga tredjeparts-SDK:er för analys, beteendespårning, kraschrapportering till
-        externa aktörer eller riktad annonsering.
-      </p>
-    </section>
+    <h2>5. Annonsering (Google AdMob), GDPR och köp i appen</h2>
+    <p>
+      I gratisläget visas en bannerannons som levereras av <strong>Google AdMob</strong> (Google Ireland Limited).
+      För att kunna visa annonser, begränsa hur ofta samma annons visas samt mäta annonsleverans kan
+      Google Mobile Ads SDK behandla:
+    </p>
+    <ul>
+      <li>Enhetsidentifierare (Device ID).</li>
+      <li>Ungefärlig plats baserad på enhetens IP-adress.</li>
+      <li>Teknisk enhets-, prestanda- och kraschdiagnostik samt interaktion med annonser.</li>
+    </ul>
+    <p>
+      Innan annonser laddas inom EU/EES, Storbritannien och Schweiz inhämtas ditt samtycke via Googles
+      samtyckesverktyg (<strong>User Messaging Platform / UMP</strong>). Du kan när som helst granska,
+      ändra eller återkalla ditt samtycke inne i appen under
+      <strong>Inställningar → Annons- & integritetsinställningar (GDPR)</strong>.
+    </p>
+    <p>
+      Om du köper <strong>Perrongen Pro</strong> inaktiveras alla annonsanrop permanent i appen.
+      Engångsköpet hanteras helt av Apple via App Store (StoreKit) och utvecklaren får aldrig tillgång
+      till dina betalnings- eller kortuppgifter.
+    </p>
 
-    <section>
-      <h2>6. Ändringar i policyn</h2>
-      <p>
-        Om appens funktioner förändras på ett sätt som påverkar hur information behandlas uppdateras denna
-        integritetspolicy och datumet högst upp på sidan.
-      </p>
-    </section>
+    <h2>6. Ändringar i policyn</h2>
+    <p>
+      Om appens funktioner förändras på ett sätt som påverkar hur information behandlas uppdateras denna
+      integritetspolicy och datumet högst upp på sidan.
+    </p>
 
-    <section>
-      <h2>7. Kontakt</h2>
-      <p>
-        Har du frågor om denna integritetspolicy eller hur Perrongen fungerar är du välkommen att kontakta
-        utvecklaren:
-      </p>
-      <p>
-        <strong>Conny Ahlgren</strong><br />
-        E-post: <a href="mailto:conny@ahlgren.me">conny@ahlgren.me</a>
-      </p>
-    </section>
+    <h2>7. Kontakt</h2>
+    <p>
+      Har du frågor om denna integritetspolicy, dina rättigheter enligt GDPR eller hur Perrongen fungerar
+      är du välkommen att kontakta utvecklaren:
+    </p>
+    <p>
+      <strong>Conny Ahlgren</strong><br />
+      E-post: <a href="mailto:conny@ahlgren.me">conny@ahlgren.me</a>
+    </p>
+
+    <hr />
+
+    <div class="eyebrow">English Summary</div>
+    <h2>Privacy Policy – Perrongen</h2>
+    <p>
+      <strong>Perrongen</strong> provides real-time Swedish railway departure and arrival boards, route stops,
+      and live train positions using open data from Trafikverket and Apple MapKit. No user account is required,
+      and no personal data is stored on developer servers.
+    </p>
+    <ul>
+      <li><strong>Location (GPS):</strong> Used strictly on-device while the app is in use to find nearby stations. Exact GPS coordinates are never transmitted or stored externally.</li>
+      <li><strong>Advertising & GDPR Consent:</strong> The free version displays a banner ad via Google AdMob (Google Ireland Limited), which may process Device ID, IP-based coarse location, ad interactions, and diagnostics. In the EEA/UK/Switzerland, consent is requested via Google's User Messaging Platform (UMP) prior to loading ads and can be updated anytime under <em>Settings → Annons- & integritetsinställningar (GDPR)</em>.</li>
+      <li><strong>In-App Purchase (Perrongen Pro):</strong> Processed entirely by Apple via StoreKit. Unlocking Pro permanently removes all ads and disables ad requests.</li>
+      <li><strong>Contact:</strong> Conny Ahlgren – <a href="mailto:conny@ahlgren.me">conny@ahlgren.me</a></li>
+    </ul>
 
     <footer>
-      Perrongen &ndash; Nästa tåg &amp; spår i realtid.
+      Perrongen – Nästa tåg & spår i realtid.
     </footer>
   </main>
 </body>
